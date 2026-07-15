@@ -1,0 +1,2 @@
+# Single-Cell-RNA-Seq-Analysis-Pipeline-with-PCA-K-Means-Clustering-Marker-Gene-Discovery
+End-to-end Python pipeline for single-cell RNA sequencing (scRNA-seq) analysis. Performs quality control, normalization, dimensionality reduction using PCA, unsupervised K-Means clustering, marker gene discovery through differential expression analysis, and interactive visualizations to identify distinct cell populations. 
